@@ -1,0 +1,53 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subtração com Centenas, Dezenas e Unidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Subtração com Centenas, Dezenas e Unidades</h1>
+    <p>Clique nos blocos ou números para marcar os que devem ser removidos. Pressione <b>Delete</b> para apagar o último ❌.</p>
+
+    <div class="controls">
+        <input id="a" type="number" min="0" max="999" value="423" />
+        <input id="b" type="number" min="0" max="999" value="178" />
+        <button id="montar">Montar</button>
+    </div>
+
+    <div class="boards">
+        <div class="board">
+            <div class="board-title">🔵 Minuendo</div>
+            <div class="visual">
+                <div class="column"><div class="col-title">Centenas</div><div id="centenasA"></div></div>
+                <div class="column"><div class="col-title">Dezenas</div><div id="dezenasA"></div></div>
+                <div class="column"><div class="col-title">Unidades</div><div id="unidadesA"></div></div>
+            </div>
+        </div>
+        <div class="board">
+            <div class="board-title">🟠 Subtraendo</div>
+            <div class="visual">
+                <div class="column"><div class="col-title">Centenas</div><div id="centenasB"></div></div>
+                <div class="column"><div class="col-title">Dezenas</div><div id="dezenasB"></div></div>
+                <div class="column"><div class="col-title">Unidades</div><div id="unidadesB"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="numbers-board">
+        <div class="board-title">Números de 0 a 1000 em linhas de 100</div>
+        <div id="numbersRow"></div>
+    </div>
+
+    <div class="resultado-completo" id="resultadoCompleto"></div>
+
+    <div class="steps">
+        <h3>Blocos restantes (resposta)</h3>
+        <div id="remaining"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

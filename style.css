@@ -1,0 +1,189 @@
+/* style.css - revisado e funcional */
+:root {
+    font-family: Inter, system-ui, Arial;
+}
+
+body {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+    color: #222;
+    background: #f9f9f9;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input[type=number] {
+    width: 100px;
+    padding: 8px;
+    font-size: 16px;
+    margin-right: 8px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 15px;
+    margin-left: 6px;
+    cursor: pointer;
+}
+
+.boards {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.board {
+    flex: 1;
+    background: #fff;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.board-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.visual {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.column {
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-radius: 8px;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.col-title {
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.block {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin: 2px;
+    border-radius: 4px;
+    text-align: center;
+    line-height: 30px;
+    font-weight: 600;
+    position: relative;
+    cursor: pointer;
+}
+
+.block.centena { background: #cfe8ff; border: 1px solid #96c6ff; }
+.block.dezena { background: #c3ffc0; border: 1px solid #7ed57f; }
+.block.unidade { background: #fff28c; border: 1px solid #e0d05f; }
+.block.subtraendo { background: #ffd4c4; border: 1px solid #ff9a7b; }
+
+.block .xmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: red;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+.steps {
+    margin-top: 18px;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.numbers-board {
+    margin-top: 30px;
+    max-height: 500px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.numbers-board .board-title {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+.number-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+
+.numbers-row {
+    display: flex;
+    gap: 2px;
+    flex-wrap: nowrap; /* linha de 10 números como teclado */
+}
+
+.number {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border-radius: 3px;
+    background: #d0e1ff;
+    text-align: center;
+    line-height: 28px;
+    cursor: pointer;
+    position: relative;
+    font-weight: 600;
+    font-size: 11px;
+    color: #0055aa;
+}
+
+.number.dezena { background: #c3ffc0; color: #2d7a2d; }
+.number.unidade { background: #fff28c; color: #a38f00; }
+.number.subtraendo { background: #ffd4c4; color: #aa3300; }
+
+.number .xmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: red;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+.resultado-completo {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f0f0f0;
+    border-radius: 8px;
+    font-size: 16px;
+}
